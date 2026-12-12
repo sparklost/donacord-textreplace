@@ -1,15 +1,15 @@
-# endcord-textreplace
-An extension for [endcord](https://github.com/sparklost/endcord) discord TUI client, that replaces message text with extended regex before its sent.
+# donacord-textreplace
+An extension for [donacord](https://github.com/sparklost/donacord) discord TUI client, that replaces message text with extended regex before its sent.
 
 ## Installing
-See [official extensions documentation](https://github.com/sparklost/endcord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
+See [official extensions documentation](https://github.com/sparklost/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
 Available options:
-- Git clone into `Extensions` directory located in endcord config directory.
-- Run `endcord -i https://github.com/sparklost/endcord-textreplace`
-- Or use endcord client-side command `install_extension sparklost/endcord-textreplace`  
+- Git clone into `Extensions` directory located in donacord config directory.
+- Run `donacord -i https://github.com/sparklost/donacord-textreplace`
+- Or use donacord client-side command `install_extension sparklost/donacord-textreplace`  
 
 ## Configuration
-Replacement rules can be configured in `textreplace_rules.json` which is generated in endcord config dir.  
+Replacement rules can be configured in `textreplace_rules.json` which is generated in donacord config dir.  
 The rules are written in following format:
 ```json
 [
@@ -36,6 +36,6 @@ You can also verify json on online json checkers.
 ## Disclaimer
 > [!WARNING]
 > Using third-party client is against Discord's Terms of Service and may cause your account to be banned!  
-> **Use endcord and/or this extension at your own risk!**  
+> **Use donacord and/or this extension at your own risk!**  
 > If this extension is modified, it may be used for harmful or unintended purposes.  
 > **The developer is not responsible for any misuse or for actions taken by users.**  
